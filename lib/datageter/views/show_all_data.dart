@@ -1,8 +1,8 @@
 // Main List Screen
-import 'package:dataupload/datageter/controller/data_controller.dart';
-import 'package:dataupload/datageter/views/upload_data.dart';
-import 'package:dataupload/datageter/views/widgets/customer_card.dart';
-import 'package:dataupload/utils/constants/app_color.dart';
+import 'package:PanchamMobile/datageter/controller/data_controller.dart';
+import 'package:PanchamMobile/datageter/views/upload_data.dart';
+import 'package:PanchamMobile/datageter/views/widgets/customer_card.dart';
+import 'package:PanchamMobile/utils/constants/app_color.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:get/get_core/src/get_main.dart';

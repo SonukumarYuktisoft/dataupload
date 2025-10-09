@@ -1,4 +1,4 @@
-import 'package:dataupload/utils/constants/app_color.dart';
+import 'package:PanchamMobile/utils/constants/app_color.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import '../controller/data_controller.dart';

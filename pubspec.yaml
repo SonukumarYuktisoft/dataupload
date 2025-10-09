@@ -1,4 +1,4 @@
-name: dataupload
+name: PanchamMobile
 description: "A new Flutter project."
 # The following line prevents the package from being accidentally published to
 # pub.dev using `flutter pub publish`. This is preferred for private packages.
@@ -37,7 +37,14 @@ dependencies:
   dio: ^5.9.0
   get: ^4.7.2
   shared_preferences: ^2.5.3
+  flutter_launcher_icons: ^0.14.4
+  url_launcher: ^6.3.2
+  font_awesome_flutter: ^10.10.0
 
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/appLogo.png"
 dev_dependencies:
   flutter_test:
     sdk: flutter

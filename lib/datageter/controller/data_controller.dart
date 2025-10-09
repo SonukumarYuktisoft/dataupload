@@ -1,8 +1,9 @@
 import 'dart:ui';
 
-import 'package:dataupload/datageter/models/customer_model.dart';
-import 'package:dataupload/services/api_services.dart';
-import 'package:dataupload/utils/constants/app_color.dart';
+import 'package:PanchamMobile/datageter/models/customer_model.dart';
+import 'package:PanchamMobile/datageter/views/show_all_data.dart';
+import 'package:PanchamMobile/services/api_services.dart';
+import 'package:PanchamMobile/utils/constants/app_color.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
@@ -74,6 +75,9 @@ class DataController extends GetxController {
         );
         // Refresh the list after successful upload
         fetchData();
+        // Navigate to the ShowAllData screen (use your route name or widget)
+        // Replace '/showAllData' with your actual route name if different.
+        Future.microtask(() => Get.offAll(() =>  ShowAllData()));
       } else {
         Get.log("Failed to upload data");
         Get.snackbar("Error", "Failed to upload data");

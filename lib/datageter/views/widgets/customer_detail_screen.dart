@@ -1,5 +1,5 @@
-import 'package:dataupload/datageter/models/customer_model.dart';
-import 'package:dataupload/utils/constants/app_color.dart';
+import 'package:PanchamMobile/datageter/models/customer_model.dart';
+import 'package:PanchamMobile/utils/constants/app_color.dart';
 import 'package:flutter/material.dart';
 
 class CustomerDetailScreen extends StatelessWidget {
@@ -54,10 +54,7 @@ class CustomerDetailScreen extends StatelessWidget {
               padding: const EdgeInsets.all(24),
               decoration: BoxDecoration(
                 gradient: LinearGradient(
-                  colors: [
-                    AppColor.primary,
-                    AppColor.primary.withOpacity(0.8),
-                  ],
+                  colors: [AppColor.primary, AppColor.primary.withOpacity(0.8)],
                   begin: Alignment.topLeft,
                   end: Alignment.bottomRight,
                 ),
@@ -244,13 +241,10 @@ class CustomerDetailScreen extends StatelessWidget {
                       ? _buildEmptyState()
                       : Column(
                           children: [
-                            ...customer.soldItems
-                                .asMap()
-                                .entries
-                                .map((entry) => _buildItemCard(
-                                      entry.value,
-                                      entry.key + 1,
-                                    )),
+                            ...customer.soldItems.asMap().entries.map(
+                              (entry) =>
+                                  _buildItemCard(entry.value, entry.key + 1),
+                            ),
                             const SizedBox(height: 16),
                             _buildBillSummary(),
                           ],
@@ -298,10 +292,7 @@ class CustomerDetailScreen extends StatelessWidget {
           const SizedBox(height: 8),
           Text(
             'This customer hasn\'t purchased any items yet',
-            style: TextStyle(
-              color: AppColor.textSecondary,
-              fontSize: 14,
-            ),
+            style: TextStyle(color: AppColor.textSecondary, fontSize: 14),
             textAlign: TextAlign.center,
           ),
         ],
@@ -565,18 +556,11 @@ class CustomerDetailScreen extends StatelessWidget {
   Widget _buildDetailItem(String label, String value, IconData icon) {
     return Column(
       children: [
-        Icon(
-          icon,
-          color: AppColor.primary,
-          size: 20,
-        ),
+        Icon(icon, color: AppColor.primary, size: 20),
         const SizedBox(height: 6),
         Text(
           label,
-          style: const TextStyle(
-            color: AppColor.textSecondary,
-            fontSize: 11,
-          ),
+          style: const TextStyle(color: AppColor.textSecondary, fontSize: 11),
         ),
         const SizedBox(height: 2),
         Text(
@@ -592,8 +576,11 @@ class CustomerDetailScreen extends StatelessWidget {
   }
 
   Widget _buildBillSummary() {
-    final itemCount = customer.soldItems.fold(0, (sum, item) => sum + item.quantity);
-    
+    final itemCount = customer.soldItems.fold(
+      0,
+      (sum, item) => sum + item.quantity,
+    );
+
     return Container(
       padding: const EdgeInsets.all(20),
       decoration: BoxDecoration(
@@ -615,10 +602,7 @@ class CustomerDetailScreen extends StatelessWidget {
             children: [
               const Text(
                 'Subtotal',
-                style: TextStyle(
-                  color: AppColor.textPrimary,
-                  fontSize: 14,
-                ),
+                style: TextStyle(color: AppColor.textPrimary, fontSize: 14),
               ),
               Text(
                 '₹${totalBillAmount.toStringAsFixed(2)}',
@@ -636,10 +620,7 @@ class CustomerDetailScreen extends StatelessWidget {
             children: [
               Text(
                 'Total Items',
-                style: TextStyle(
-                  color: AppColor.textSecondary,
-                  fontSize: 14,
-                ),
+                style: TextStyle(color: AppColor.textSecondary, fontSize: 14),
               ),
               Text(
                 '$itemCount',

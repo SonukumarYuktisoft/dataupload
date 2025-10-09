@@ -1,7 +1,7 @@
 import 'dart:convert';
 import 'dart:developer';
 
-import 'package:dataupload/services/shared_preferences_services.dart';
+import 'package:PanchamMobile/services/shared_preferences_services.dart';
 import 'package:dio/dio.dart';
 
 class ApiServices {
